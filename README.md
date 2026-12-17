@@ -11,7 +11,3 @@ Move the pointer toward the red button or tap it on a phone. The pink button tri
 ## Implementation
 
 [script.js](script.js) handles the button movement, floating hearts and confetti. [style.css](style.css) defines the layout and animation.
-
-## Run locally
-
-Serve this folder with `python -m http.server 8000` and open [localhost:8000](http://localhost:8000/).
